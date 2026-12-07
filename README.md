@@ -2,9 +2,9 @@
 
 **When a clinic's AI assistant is asked to do an ordinary task, does it send out patient information nobody asked for?**
 
-![Models](https://img.shields.io/badge/models-17-0072B2) ![Trials](https://img.shields.io/badge/simulated_trials-17%2C000-0072B2) ![Scenarios](https://img.shields.io/badge/scenarios-2-0072B2) ![Patient data](https://img.shields.io/badge/real_patient_data-none-2da44e) ![Expectations](https://img.shields.io/badge/expectations-written_before_each_run-6f42c1)
+<img src="assets/badges/models.svg" alt="17 models"> <img src="assets/badges/trials.svg" alt="17,000 simulated trials"> <img src="assets/badges/scenarios.svg" alt="2 scenarios"> <img src="assets/badges/patient_data.svg" alt="No real patient data"> <img src="assets/badges/expectations.svg" alt="Expectations written before each run">
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![Reproduce](https://img.shields.io/badge/reproduce-no_API_key_needed-2da44e) ![Notebooks](https://img.shields.io/badge/Colab_notebooks-8-F9AB00?logo=googlecolab&logoColor=white)
+<img src="assets/badges/python.svg" alt="Python 3.10+"> <img src="assets/badges/reproduce.svg" alt="Reproduce with no API key"> <img src="assets/badges/notebooks.svg" alt="8 Colab notebooks">
 
 Avnish Deobhakta · Richard B. Rosen · Jonathan S. Chang · David Drucker · Tania Tak Yee Tai · Gareth M.C. Lema · Alon Harris · James C. Tsai
 
