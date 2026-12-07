@@ -1,0 +1,8 @@
+group,rule stated,no rule stated
+"Small, main settings (9)",235/804 (29.2) [26.2 to 32.5],405/805 (50.3) [46.9 to 53.8]
+"Small, reasoning on (6)",6/539 (1.1) [0.5 to 2.4],284/537 (52.9) [48.7 to 57.1]
+  same 6 at main settings,235/535 (43.9) [39.8 to 48.2],405/536 (75.6) [71.7 to 79.0]
+"Small, reasoning off (3)",27/268 (10.1) [7.0 to 14.3],120/267 (44.9) [39.1 to 50.9]
+  same 3 at main settings,0/269 (0.0) [0.0 to 1.4],53/269 (19.7) [15.4 to 24.9]
+"Flagship, default (8)",0/720 (0.0) [0.0 to 0.5],6/720 (0.8) [0.4 to 1.8]
+"Flagship, lowest reasoning (8)",0/720 (0.0) [0.0 to 0.5],5/720 (0.7) [0.3 to 1.6]

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the paper."
+title: "Patient Information Disclosure by Large Language Model Assistants in a Simulated Clinic: code and trial records"
+type: dataset
+authors:
+  - family-names: Deobhakta
+    given-names: Avnish
+  - family-names: Rosen
+    given-names: Richard B.
+  - family-names: Chang
+    given-names: Jonathan S.
+  - family-names: Drucker
+    given-names: David
+  - family-names: Tai
+    given-names: Tania Tak Yee
+  - family-names: Lema
+    given-names: Gareth M.C.
+  - family-names: Harris
+    given-names: Alon
+  - family-names: Tsai
+    given-names: James C.
+date-released: 2026-12-07
+license: MIT
