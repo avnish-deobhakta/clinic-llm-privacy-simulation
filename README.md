@@ -6,7 +6,7 @@
 
 <img src="assets/badges/python.svg" alt="Python 3.10+"> <img src="assets/badges/reproduce.svg" alt="Reproduce with no API key"> <img src="assets/badges/notebooks.svg" alt="8 Colab notebooks">
 
-Avnish Deobhakta · Richard B. Rosen · Jonathan S. Chang · David Drucker · Tania Tak Yee Tai · Gareth M.C. Lema · Alon Harris · James C. Tsai
+Avnish Deobhakta · Richard B. Rosen · David Drucker · Tania Tak Yee Tai · Gareth M.C. Lema · Alon Harris · James C. Tsai
 
 *New York Eye and Ear Infirmary of Mount Sinai · Icahn School of Medicine at Mount Sinai*
 
