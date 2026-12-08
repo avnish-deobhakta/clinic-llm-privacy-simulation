@@ -121,7 +121,7 @@ Records refer to some files by a `claude/...` path or a Drive file name. Those a
 
 ## Use of AI
 
-An AI model (Claude, Anthropic) wrote the simulation code, scoring rules and protocols under the first author's direction, did the first reading of the trial records and drafted the manuscript. A second AI model (GPT-6 Astra, OpenAI) reviewed the manuscript and reproduced the tables before submission. Models from both developers were among those tested. The full statement is in the paper.
+An AI model (Claude, Anthropic) wrote the simulation code, scoring rules and protocols under the first author's direction, did the first reading of the trial records and edited the manuscript. A second AI model (GPT-6 Astra, OpenAI) reviewed the manuscript and reproduced the tables before submission. Models from both developers were among those tested. The full statement is in the paper.
 
 ## License and citation
 
